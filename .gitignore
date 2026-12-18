@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Environment & secrets (for future backend phases)
+.env
+.env.local
+application-local.properties
+application-secrets.yml
+
+# Future build directories (React / Spring Boot)
+node_modules/
+dist/
+build/
+target/
