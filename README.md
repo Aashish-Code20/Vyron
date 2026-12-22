@@ -12,16 +12,6 @@ Designed as a flagship GitHub project that prioritizes readable source code, smo
 
 ---
 
-## Live Preview & Screenshots
-
-> Add your GitHub Pages live link and fresh screenshots after publishing.
-
-- **Live Demo:** `https://Aashish-Code20.github.io/VYRON/` *(update after deploying)*
-- **Screenshots:**
-  - `docs/screenshot-desktop.png` *(placeholder — capture after customizing)*
-  - `docs/screenshot-mobile.png` *(placeholder — capture after customizing)*
-
----
 
 ## Design System
 
@@ -88,51 +78,16 @@ VYRON/
 │   └── VYRON-Resume.pdf        # Starter placeholder PDF (replace with yours)
 ├── .gitignore
 └── README.md
-```
 
----
 
-## How to Run Locally
 
-1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/Aashish-Code20/VYRON.git
-   cd VYRON
-   ```
-2. Open `index.html` directly in your browser — **no build step or package manager required**.
-   - Alternatively, use the **Live Server** extension in VS Code or a quick local server:
-     ```bash
-     python -m http.server 8080
-     ```
-     Then open `http://localhost:8080`.
 
----
 
-## How to Edit Your Personal Info in VS Code
 
-Most personal details are centralized in **one beginner-friendly block** called `PERSONAL_INFO` at the top of `js/script.js`:
 
-| What to Change | Where to Edit |
-| --- | --- |
-| Name, title, institution, GitHub, LinkedIn, email, bio | `PERSONAL_INFO` at the top of `js/script.js` |
-| Typing phrases under your name | `TYPING_PHRASES` in `js/script.js` |
-| Active & upcoming technical skills | `SKILLS_DATA` in `js/script.js` |
-| Projects (change `placeholder: false` when adding real repos) | `PROJECTS_DATA` in `js/script.js` |
-| Degree, branch, academic years, school | `#education` section in `index.html` |
-| Certifications & coding achievements | `#achievements` section in `index.html` |
-| Profile photo | Replace `assets/images/profile-placeholder.jpg` |
-| Resume PDF | Replace `resume/VYRON-Resume.pdf` |
 
-### Remaining Placeholders Checklist
 
-- [ ] Replace `hello@vyron.dev` in `PERSONAL_INFO.email` inside `js/script.js` (and `index.html` if desired)
-- [ ] Replace `assets/images/profile-placeholder.jpg` with your photo
-- [ ] Replace placeholder degree/years and school inside `#education` in `index.html`
-- [ ] Replace sample entries in `PROJECTS_DATA` inside `js/script.js` as you build real projects
-- [ ] Add verified achievements as you earn them inside `#achievements`
-- [ ] Replace `resume/VYRON-Resume.pdf` with your actual resume PDF
 
----
 
 ## Future Full-Stack Architecture
 
